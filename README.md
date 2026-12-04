@@ -14,14 +14,14 @@ I am currently preparing for **Fall 2027 graduate research opportunities** in RF
 
 ### RF/mmWave IC Design
 
-**28 GHz Two-Stage Class-A SiGe Power Amplifier — Physical Verification and AI-Assisted Optimization**  
+**Open-Source RFIC Design, Physical Verification and AI-Assisted Optimization of a 28-GHz Two-Stage Class-A SiGe Power Amplifier**  
 Undergraduate thesis and continuing research · Supervisor: Aysha Tabassum · First-author manuscript submitted to ICCIT 2026
 
 - Developed an open-source RFIC flow using IHP SG13G2 130-nm SiGe BiCMOS, Qucs-S, ngspice/Xyce, openEMS and KLayout.
 - Re-verification of the saved process-aware thesis schematic yielded **15.94 dB gain at 28 GHz**, superseding the earlier reported 17.40 dB.
 - Full-chip GDSII: zero violations across the full 871-rule IHP DRC set (including density and antenna checks) and successful PA-core LVS. Post-layout EM-aware simulation yielded **17.67 dB S21**, S11/S22 of −16.4 dB and a 23.4–31.0 GHz 3-dB bandwidth.
-- Stable across 36 evaluated PVT corners; all 1,000 small-signal Monte Carlo samples met specifications. HBT stress analysis and Palace FEM cross-check were also performed.
-- Uncertainty-aware optimization on ~2,500 simulator-cross-checked runs achieved 19.8 dB gain, 11.7 dBm Psat and 15.7% PAE at schematic level. **6/6 corner-robust designs** met all design rules across three process corners.
+- Stable across 36 evaluated PVT corners; all 1,000 small-signal Monte Carlo samples met specifications (reported S21: 17.63 ± 0.29 dB, mean ± SD). Stability at the PVT corners does not establish that all performance specifications passed at every corner. HBT stress analysis and Palace FEM cross-check were also performed.
+- Uncertainty-aware optimization on ~2,500 simulator-cross-checked runs achieved 19.8 dB gain, 11.7 dBm Psat and 15.7% PAE at schematic level. **6/6 corner-robust conformal-search designs** met all design rules across three process corners, versus 0/4 mean-only search designs.
 - All reported RF performance is simulation-based; no fabricated or measured silicon is claimed.
 
 [Research details →](https://aryanaditta.github.io/academic/research.html#pa28)
@@ -54,7 +54,7 @@ Research collaboration with Zakia Sultana, Ph.D. Candidate, MSCAD Laboratory, Un
 - Post-route PPA benchmark: 1,102 RTL designs at 45 nm, with additional characterization of 287 at 130 nm (SKY130) and 293 at 7 nm (ASAP7), using Yosys/ABC, OpenSTA and OpenROAD.
 - Development cross-validation: median relative errors of 7.9% for area and 10.9% for power; ~30× faster than the full flow including feature extraction, with 90% conformal prediction intervals. Separate prospective evaluation on 83 blind external designs.
 - RTL-and-testbench activity-conditioned power prediction reduced median workload-power error from 29.9% to 19.4%.
-- Verification-gated LLM agent uses simulation, formal equivalence checks where applicable and physical implementation; met PPA targets on 4 of 9 public designs, accepting only verification-passing changes.
+- Verification-gated LLM agent uses simulation, formal equivalence checks where applicable and physical implementation; met PPA targets on 4 of 9 public designs, accepting only verification-passing changes. Formal equivalence checks were subject to timeouts on some multiplier-heavy designs.
 
 The earlier frozen mapped-area/pre-layout timing study remains separate: 681 labelled configurations in 498 source-connected components, with paired prospective area MAE of 8,382 → 3,015 µm² and timing MAE of 0.167 → 0.136 ns on separate 39-design cohorts. Its public repository is not a release of the expanded post-route study.
 
@@ -62,9 +62,9 @@ The earlier frozen mapped-area/pre-layout timing study remains separate: 681 lab
 
 ## Peer-Reviewed Publications
 
-1. **A. R. Aditta**, P. K. Das, U. R. Arshee and A. B. M. Aowlad Hossain, “SenseStick: A Bangla-English Edge-AI Cane for Road-Safety and Biomedical Reliability Monitoring,” **IEEE BECITHCON 2026**. *(First Author)*
-2. P. K. Das, S. M. R. Islam and **A. R. Aditta**, “LMatchNet-V: Physics-Seeded Learning for Vendor-Aware RF L-Section Matching with Adaptive Safe-Library Search,” **IEEE MARSCON 2026**.
-3. M. A. Jahin, S. Soudeep, **A. R. Aditta**, M. F. Mridha, N. Fahad and M. J. Hossen, “Vision Transformers for End-to-End Quark-Gluon Jet Classification from Calorimeter Images,” **Communications in Computer and Information Science, Springer**, 2025. [DOI](https://doi.org/10.1007/978-981-95-0988-1_10).
+1. **A. R. Aditta**, P. K. Das, U. R. Arshee and A. B. M. Aowlad Hossain, “SenseStick: A Bangla-English Edge-AI Cane for Road-Safety and Biomedical Reliability Monitoring,” **IEEE BECITHCON 2026**. *(First Author)* [Author copy](https://drive.google.com/file/d/1JmnCS7p8Dzb2zTmdsTr73tODk1t7eSe9/view?usp=sharing)
+2. P. K. Das, S. M. R. Islam and **A. R. Aditta**, “LMatchNet-V: Physics-Seeded Learning for Vendor-Aware RF L-Section Matching with Adaptive Safe-Library Search,” **IEEE MARSCON 2026**. [Author copy](https://drive.google.com/file/d/1YZfiHtkOM38T6gcpFzBMdiZNl4VL89nJ/view?usp=sharing)
+3. M. A. Jahin, S. Soudeep, **A. R. Aditta**, M. F. Mridha, N. Fahad and M. J. Hossen, “Vision Transformers for End-to-End Quark-Gluon Jet Classification from Calorimeter Images,” **Communications in Computer and Information Science, Springer**, 2025. [DOI](https://doi.org/10.1007/978-981-95-0988-1_10) · [Author copy](https://drive.google.com/file/d/1oBs38yfG7WvZUGNwRM8XndiOgWDq2sgg/view?usp=sharing).
 
 ## Current Manuscripts
 
@@ -98,7 +98,10 @@ IHP SG13G2 · Qucs-S · ngspice · Xyce · KLayout · openEMS · Palace · CST S
 Verilog · Yosys · ABC · OpenSTA · Nangate45 · SKY130 · ASAP7 · OpenROAD · Verilator · floorplanning · constraint handling · CP-SAT · simulated annealing
 
 **Machine Learning / Scientific Computing**  
-Python · C · C++ · PyTorch · TensorFlow/Keras · scikit-learn · XGBoost · NumPy · Pandas · MATLAB · GNNs · CNNs · tree-based models · regression/classification
+Python · C · C++ · MATLAB · NumPy · Pandas · Matplotlib · Streamlit · PyTorch · TensorFlow/Keras · scikit-learn · XGBoost · OpenCV · GNNs · CNNs · conformal prediction · Bayesian optimization · LLM agents
+
+**Embedded Systems**  
+Raspberry Pi · ESP32 · Arduino · emu8086
 
 **Research Workflow**  
 Git · LaTeX · Zotero · source/provenance tracking · grouped evaluation · prospective prediction freezes · reproducible experimentation
@@ -110,9 +113,13 @@ Git · LaTeX · Zotero · source/provenance tracking · grouped evaluation · pr
 - **Class Rank:** 5 / 60 *(Top 8.3%)*
 - **Final four term GPAs:** 3.89, 4.00, 4.00, 3.88
 - **Dean’s Awards:** 3rd and 4th Year
-- **Technical Scholarship:** KUET
+- **Technical Scholarship:** KUET, first three undergraduate years
 - **President:** KUET Research Society, ECE, 2025–2026
 - **General Secretary:** KUET Debating Society, 2023–2026
+- **Organizing Secretary:** KUET Business and Entrepreneurship Club, 2024–2026
+- **Professional experience:** Ulkasemi Campus Ambassador (Aug 2024–Sep 2025); WEGRO Data Analyst Intern (Mar–Jul 2025)
+
+[Full academic profile](https://aryanaditta.github.io/academic/profile.html) · [Publications and manuscripts](https://aryanaditta.github.io/academic/publications.html)
 
 ## Research Direction
 
