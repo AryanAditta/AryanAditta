@@ -3,7 +3,7 @@
 **Electronics & Communication Engineering Graduate · RF/mmWave IC Design · Analog/RF IC · VLSI/EDA · Design Automation**  
 Khulna University of Engineering & Technology (KUET) · Dhaka, Bangladesh
 
-[Google Scholar](https://scholar.google.com/citations?user=Id4ByyUAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/arian-rahman-aditta/)  
+[Academic Website](https://aryanaditta.github.io/academic/) · [CV](https://aryanaditta.github.io/academic/Arian_Rahman_Aditta_CV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=Id4ByyUAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/arian-rahman-aditta/)  
 
 
 I am an ECE graduate working across two complementary hardware-design directions: **RF/mmWave integrated-circuit design** and **VLSI/EDA**. My research focuses on physically meaningful design, verification and design automation, with machine learning used where it adds measurable value rather than replacing circuit, geometric or EDA verification.
@@ -14,59 +14,64 @@ I am currently preparing for **Fall 2027 graduate research opportunities** in RF
 
 ### RF/mmWave IC Design
 
-**28 GHz SiGe Power Amplifier Design & Verification**  
-Undergraduate thesis · First-author manuscript submitted to ICCIT 2026
+**28 GHz Two-Stage Class-A SiGe Power Amplifier — Physical Verification and AI-Assisted Optimization**  
+Undergraduate thesis and continuing research · Supervisor: Aysha Tabassum · First-author manuscript submitted to ICCIT 2026
 
-- Designed and simulated a two-stage 28 GHz Class-A SiGe PA using the **IHP SG13G2 130-nm SiGe BiCMOS Open PDK**.
-- Built a progressive **ideal-passive → PDK-aware → EM-aware** realization flow using Qucs-S, ngspice/Xyce, KLayout and EM-aware modeling.
-- The final process-aware configuration achieved **17.4 dB gain at 28 GHz**.
-- ML-assisted candidate screening is used as a supporting design-space tool while circuit simulation and RF verification remain the primary evidence.
-- Current continuation targets **full-custom layout, physical verification and GDSII-level realization**.
+- Developed an open-source RFIC flow using IHP SG13G2 130-nm SiGe BiCMOS, Qucs-S, ngspice/Xyce, openEMS and KLayout.
+- Re-verification of the saved process-aware thesis schematic yielded **15.94 dB gain at 28 GHz**, superseding the earlier reported 17.40 dB.
+- Full-chip GDSII: zero violations across the full 871-rule IHP DRC set (including density and antenna checks) and successful PA-core LVS. Post-layout EM-aware simulation yielded **17.67 dB S21**, S11/S22 of −16.4 dB and a 23.4–31.0 GHz 3-dB bandwidth.
+- Stable across 36 evaluated PVT corners; all 1,000 small-signal Monte Carlo samples met specifications. HBT stress analysis and Palace FEM cross-check were also performed.
+- Uncertainty-aware optimization on ~2,500 simulator-cross-checked runs achieved 19.8 dB gain, 11.7 dBm Psat and 15.7% PAE at schematic level. **6/6 corner-robust designs** met all design rules across three process corners.
+- All reported RF performance is simulation-based; no fabricated or measured silicon is claimed.
 
+[Research details →](https://aryanaditta.github.io/academic/research.html#pa28)
 
-
-**27 GHz SiGe RF Front-End Design-Space Generation**  
+**27 GHz SiGe RF Front-End Design-Space Generation and AI Design Assistant**  
 Mentored research with Sultan Muhammad Ikram, RF/mmWave MMIC Designer, Neural Semiconductor Limited
 
-- Parameterized **common-emitter and cascode PA** families in IHP SG13G2 with controlled variation of device sizing, bias, RF chokes and input/output matching networks.
-- Building a private circuit parameter-performance dataset through repeatable **DC, small-signal, stability and large-signal** characterization using Qucs-S, ngspice, Xyce and Python.
-- Extending the framework toward **common-emitter and cascode LNAs** for comparative PA/LNA topology analysis, surrogate modeling and later ML-assisted RFIC exploration.
+- Built ~2,200 simulation-verified design records across ideal and PDK-based passives for common-emitter and cascode PA/LNA topologies, seeded by 57 hand-designed reference circuits.
+- Re-simulated 500+ designs inside Qucs-S, with small-signal numerical agreement to the scripted flow and minimum passive-value constraints of L ≥ 35 pH and C ≥ 35 fF.
+- Simulation-in-the-loop assistant uses GP/ensemble surrogates (cross-validated R² up to 0.999) and active learning, searching up to 400,000 candidates per specification; 24/24 evaluated proposals met their specifications in full circuit simulation.
+- Numerical datasets, trained models and generation/verification code remain private.
 
-[Public research repository →](https://github.com/AryanAditta/27GHz-RF-Front-End-Design-Space)
+[Public research repository →](https://github.com/AryanAditta/27GHz-RF-Front-End-Design-Space) · [Research details →](https://aryanaditta.github.io/academic/research.html#rf27)
 
 ### VLSI / EDA
 
 **GRACE: GNN-Guided Relational Decoding with Convex Shaping and Exact Repair for Constraint-Rich Floorplanning**  
-Independent research · First-author manuscript submitted to ICEEICT 2027
+Supervisor: Prof. Sheikh Md. Rabiul Islam, Department of ECE, KUET · First-author manuscript submitted to ICEEICT 2027
 
-- GRACE predicts **block relations and soft-block shapes rather than final coordinates**.
-- Deterministic relational decoding, convex shaping and exact repair convert the learned guidance into hard-legal floorplans.
-- On **100 unseen FloorSet-Lite confirmation layouts**, GRACE produced **100/100 hard-legal outputs** and outperformed the matched-time single-worker PARSAC CA-SA baseline on all 100 layouts.
-- Controlled learned-start ablations show that the learned initialization accounts for most of the wirelength advantage, while exact repair provides legality-preserving optimization through constraint surgery, local moves and CP-SAT windows.
+- GRACE predicts block relations and soft-block shapes rather than final coordinates, then uses deterministic decoding, convex shaping and exact repair.
+- On 100 unseen FloorSet-Lite confirmation layouts, GRACE produced 100/100 hard-legal outputs and outperformed the matched-time single-worker PARSAC CA-SA baseline on all 100 layouts.
+- Mean evaluation cost: 1.501 versus 7.353 (79.6% lower); normalized HPWL/GT: 1.177 versus 1.895 (37.9% lower).
+- Controlled ablations identify the learned initialization as the main source of wirelength improvement. Boundary, grouping and MIB constraints remain soft-scored in the reported formulation.
 
+[Research details →](https://aryanaditta.github.io/academic/research.html#floorplanning)
 
-
-**Source-Aware RTL-to-QoR Prediction for Early Area and Timing Estimation**  
+**Source-Aware RTL-to-PPA Prediction and Verification-Gated LLM Agent for RTL Optimization**  
 Research collaboration with Zakia Sultana, Ph.D. Candidate, MSCAD Laboratory, University of Arkansas · Manuscript in preparation
 
-- Developed a source-aware RTL-to-QoR framework separating source-derived structural representations from physical labels generated independently through **Yosys/ABC and OpenSTA**.
-- The development corpus contains **681 labelled RTL configurations grouped into 498 source-connected components**.
-- On fresh prospective paired cohorts, the Area system improved MAE from approximately **8,382 to 3,015 µm²**, while TimingV2 improved MAE from approximately **0.167 to 0.136 ns**.
-- Separate ongoing pilots extend the same reproducible-labeling philosophy toward **standardized RTL-to-power labeling** and **OpenROAD physical-design characterization** through floorplanning, placement, CTS, routing and post-route timing.
+- Post-route PPA benchmark: 1,102 RTL designs at 45 nm, with additional characterization of 287 at 130 nm (SKY130) and 293 at 7 nm (ASAP7), using Yosys/ABC, OpenSTA and OpenROAD.
+- Development cross-validation: median relative errors of 7.9% for area and 10.9% for power; ~30× faster than the full flow including feature extraction, with 90% conformal prediction intervals. Separate prospective evaluation on 83 blind external designs.
+- RTL-and-testbench activity-conditioned power prediction reduced median workload-power error from 29.9% to 19.4%.
+- Verification-gated LLM agent uses simulation, formal equivalence checks where applicable and physical implementation; met PPA targets on 4 of 9 public designs, accepting only verification-passing changes.
 
-[Reproducibility repository →](https://github.com/AryanAditta/Rtl-Qor-Source-Aware-Evaluation)
+The earlier frozen mapped-area/pre-layout timing study remains separate: 681 labelled configurations in 498 source-connected components, with paired prospective area MAE of 8,382 → 3,015 µm² and timing MAE of 0.167 → 0.136 ns on separate 39-design cohorts. Its public repository is not a release of the expanded post-route study.
+
+[Current research details →](https://aryanaditta.github.io/academic/research.html#rtl-qor) · [Earlier area/timing reproducibility repository →](https://github.com/AryanAditta/Rtl-Qor-Source-Aware-Evaluation)
 
 ## Peer-Reviewed Publications
 
 1. **A. R. Aditta**, P. K. Das, U. R. Arshee and A. B. M. Aowlad Hossain, “SenseStick: A Bangla-English Edge-AI Cane for Road-Safety and Biomedical Reliability Monitoring,” **IEEE BECITHCON 2026**. *(First Author)*
 2. P. K. Das, S. M. R. Islam and **A. R. Aditta**, “LMatchNet-V: Physics-Seeded Learning for Vendor-Aware RF L-Section Matching with Adaptive Safe-Library Search,” **IEEE MARSCON 2026**.
-3. M. A. Jahin, S. Soudeep, **A. R. Aditta**, M. F. Mridha, N. Fahad and M. J. Hossen, “Vision Transformers for End-to-End Quark-Gluon Jet Classification from Calorimeter Images,” **Communications in Computer and Information Science, Springer**, 2025.
+3. M. A. Jahin, S. Soudeep, **A. R. Aditta**, M. F. Mridha, N. Fahad and M. J. Hossen, “Vision Transformers for End-to-End Quark-Gluon Jet Classification from Calorimeter Images,” **Communications in Computer and Information Science, Springer**, 2025. [DOI](https://doi.org/10.1007/978-981-95-0988-1_10).
 
 ## Current Manuscripts
 
 - **Progressive PDK-to-EM Realization of a 28 GHz Two-Stage Class-A SiGe Power Amplifier in an Open-Source RFIC Flow** — submitted to ICCIT 2026. *(First Author)*
 - **GNN-Guided Relational Decoding with Convex Shaping and Exact Repair for Constraint-Rich Floorplanning** — submitted to ICEEICT 2027. *(First Author)*
-- **Source-Aware Evaluation of RTL Area and Timing Prediction with Prospective Confirmation** — manuscript in preparation.
+- **Benchmark Audit and Model Evaluation for Enhancer Prediction: Data Overlap, Training Adequacy and Assay Transfer** — under peer review at BMC Bioinformatics. *(First Author)*
+- **Source-Aware RTL-to-PPA Prediction and Verification-Gated LLM Agent for RTL Optimization** — manuscript in preparation.
 
 A separate broader ML-evaluation project on enhancer-prediction benchmark auditing is also maintained publicly as supporting methodological work: [Enhancer Benchmark Audit](https://github.com/AryanAditta/Enhancer-Benchmark-Audit).
 
@@ -74,22 +79,26 @@ A separate broader ML-evaluation project on enhancer-prediction benchmark auditi
 
 | Repository | Scope |
 |---|---|
-| [27GHz-RF-Front-End-Design-Space](https://github.com/AryanAditta/27GHz-RF-Front-End-Design-Space) | SiGe PA/LNA design-space generation in IHP SG13G2 using Qucs-S, ngspice, Xyce and Python |
-| [Rtl-Qor-Source-Aware-Evaluation](https://github.com/AryanAditta/Rtl-Qor-Source-Aware-Evaluation) | Reproducibility package for source-aware RTL Area/Timing prediction and prospective confirmation |
+| [27GHz-RF-Front-End-Design-Space](https://github.com/AryanAditta/27GHz-RF-Front-End-Design-Space) | Four-topology SiGe PA/LNA design-space generation and simulation-verified AI design assistant |
+| [Rtl-Qor-Source-Aware-Evaluation](https://github.com/AryanAditta/Rtl-Qor-Source-Aware-Evaluation) | Frozen earlier mapped-area/pre-layout timing study; distinct from current post-route PPA research |
 | [Enhancer-Benchmark-Audit](https://github.com/AryanAditta/Enhancer-Benchmark-Audit) | Broader ML-evaluation research on benchmark overlap, grouped evaluation and assay transfer |
 | [SenseStick-Navigation-Aid](https://github.com/AryanAditta/SenseStick-Navigation-Aid) | Prototype code and project materials associated with the published SenseStick assistive-system work |
 | [Dual-Band-Patch-Antenna](https://github.com/AryanAditta/Dual-Band-Patch-Antenna) | CST-based dual-band antenna design and full-wave EM analysis |
 
+## Selected Engineering Projects
+
+[Dual-band patch antenna](https://github.com/AryanAditta/Dual-Band-Patch-Antenna) · [DC variable voltage source](https://github.com/AryanAditta/DC-Variable-Voltage-Source) · [Rechargeable power bank](https://github.com/AryanAditta/Rechargeable-Power-Bank-Circuit) · [FIR filter design](https://github.com/AryanAditta/FIR-Filter-Design) · [8086 calculator](https://github.com/AryanAditta/8086-Microprocessor-Calculator) · [Cricket ball tracking prototype](https://github.com/AryanAditta/Cricket-ball-tracker) · [Movie recommendation app](https://github.com/AryanAditta/Movie-Recommendation-App)
+
 ## Technical Toolkit
 
 **RFIC / Circuit / EM**  
-IHP SG13G2 · Qucs-S · ngspice · Xyce · KLayout · openEMS · CST Studio Suite · LTspice · Cadence Virtuoso · S-parameters · impedance matching · stability · noise analysis
+IHP SG13G2 · Qucs-S · ngspice · Xyce · KLayout · openEMS · Palace · CST Studio Suite · LTspice · Cadence Virtuoso · S-parameters · impedance matching · stability · noise analysis
 
 **VLSI / EDA / RTL**  
-Verilog · Yosys · ABC · OpenSTA · Nangate45 · OpenROAD-oriented physical-design workflows · floorplanning · constraint handling · CP-SAT · simulated annealing
+Verilog · Yosys · ABC · OpenSTA · Nangate45 · SKY130 · ASAP7 · OpenROAD · Verilator · floorplanning · constraint handling · CP-SAT · simulated annealing
 
 **Machine Learning / Scientific Computing**  
-Python · PyTorch · TensorFlow/Keras · scikit-learn · XGBoost · NumPy · Pandas · MATLAB · GNNs · CNNs · tree-based models · regression/classification
+Python · C · C++ · PyTorch · TensorFlow/Keras · scikit-learn · XGBoost · NumPy · Pandas · MATLAB · GNNs · CNNs · tree-based models · regression/classification
 
 **Research Workflow**  
 Git · LaTeX · Zotero · source/provenance tracking · grouped evaluation · prospective prediction freezes · reproducible experimentation
