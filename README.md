@@ -3,8 +3,6 @@
 **Electronics & Communication Engineering Graduate · RF/mmWave & Analog IC Design · VLSI/EDA · Machine Learning for Design Automation**  
 Khulna University of Engineering & Technology (KUET) · Dhaka, Bangladesh
 
-[![28 GHz PA research workflow](https://raw.githubusercontent.com/AryanAditta/AryanAditta.github.io/main/assets/research/pa28-workflow.webp)](https://raw.githubusercontent.com/AryanAditta/AryanAditta.github.io/main/assets/research/pa28-workflow.webp)
-
 [Academic Website](https://aryanaditta.github.io/academic/) · [Research](https://aryanaditta.github.io/academic/research.html) · [Publications](https://aryanaditta.github.io/academic/publications.html) · [Projects](https://aryanaditta.github.io/academic/projects.html) · [CV](https://aryanaditta.github.io/academic/Arian_Rahman_Aditta_CV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=Id4ByyUAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/arian-rahman-aditta/) · [ResearchGate](https://www.researchgate.net/profile/Arian-Aditta?ev=hdr_xprf)  
 
 
@@ -18,6 +16,8 @@ I am currently preparing for **Fall 2027 graduate research opportunities** in RF
 
 **Open-Source RFIC Design, Physical Verification and AI-Assisted Optimization of a 28-GHz Two-Stage Class-A SiGe Power Amplifier**  
 Undergraduate thesis and continuing research · Supervisor: [Aysha Tabassum](https://kuet.ac.bd/ece/tabassum) · First-author manuscript submitted to ICCIT 2026
+
+[![28 GHz PA research workflow](https://raw.githubusercontent.com/AryanAditta/AryanAditta.github.io/main/assets/research/pa28-workflow.webp)](https://raw.githubusercontent.com/AryanAditta/AryanAditta.github.io/main/assets/research/pa28-workflow.webp)
 
 - Developed an open-source RFIC flow using IHP SG13G2 130-nm SiGe BiCMOS, Qucs-S, ngspice/Xyce, openEMS and KLayout.
 - Re-verification of the saved process-aware thesis schematic yielded **15.94 dB gain at 28 GHz**, superseding the earlier reported 17.40 dB.
