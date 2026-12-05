@@ -26,6 +26,8 @@ Undergraduate thesis and continuing research · Supervisor: Aysha Tabassum · Fi
 
 [Research details →](https://aryanaditta.github.io/academic/research.html#pa28)
 
+[![28 GHz PA research workflow](https://raw.githubusercontent.com/AryanAditta/AryanAditta.github.io/main/assets/research/pa28-workflow.webp)](https://raw.githubusercontent.com/AryanAditta/AryanAditta.github.io/main/assets/research/pa28-workflow.webp)
+
 **27 GHz SiGe RF Front-End Design-Space Generation and AI Design Assistant**  
 Mentored research with Sultan Muhammad Ikram, RF/mmWave MMIC Designer, Neural Semiconductor Limited
 
@@ -35,6 +37,8 @@ Mentored research with Sultan Muhammad Ikram, RF/mmWave MMIC Designer, Neural Se
 - Numerical datasets, trained models and generation/verification code remain private.
 
 [Public research repository →](https://github.com/AryanAditta/27GHz-RF-Front-End-Design-Space) · [Research details →](https://aryanaditta.github.io/academic/research.html#rf27)
+
+[![27 GHz RF front-end research workflow](https://raw.githubusercontent.com/AryanAditta/AryanAditta.github.io/main/assets/research/rf27-workflow.webp)](https://raw.githubusercontent.com/AryanAditta/AryanAditta.github.io/main/assets/research/rf27-workflow.webp)
 
 ### VLSI / EDA
 
@@ -48,6 +52,8 @@ Supervisor: Prof. Sheikh Md. Rabiul Islam, Department of ECE, KUET · First-auth
 
 [Research details →](https://aryanaditta.github.io/academic/research.html#floorplanning)
 
+[![GRACE floorplanning workflow](https://raw.githubusercontent.com/AryanAditta/AryanAditta.github.io/main/assets/research/grace-workflow.webp)](https://raw.githubusercontent.com/AryanAditta/AryanAditta.github.io/main/assets/research/grace-workflow.webp)
+
 **Source-Aware RTL-to-PPA Prediction and Verification-Gated LLM Agent for RTL Optimization**  
 Research collaboration with Zakia Sultana, Ph.D. Candidate, MSCAD Laboratory, University of Arkansas · Manuscript in preparation
 
@@ -59,6 +65,8 @@ Research collaboration with Zakia Sultana, Ph.D. Candidate, MSCAD Laboratory, Un
 The earlier frozen mapped-area/pre-layout timing study remains separate: 681 labelled configurations in 498 source-connected components, with paired prospective area MAE of 8,382 → 3,015 µm² and timing MAE of 0.167 → 0.136 ns on separate 39-design cohorts. Its public repository is not a release of the expanded post-route study.
 
 [Current research details →](https://aryanaditta.github.io/academic/research.html#rtl-qor) · [Earlier area/timing reproducibility repository →](https://github.com/AryanAditta/Rtl-Qor-Source-Aware-Evaluation)
+
+[![Current source-aware RTL-to-PPA and verification-gated LLM optimization workflow](https://raw.githubusercontent.com/AryanAditta/AryanAditta.github.io/main/assets/research/rtl-ppa-workflow.webp)](https://raw.githubusercontent.com/AryanAditta/AryanAditta.github.io/main/assets/research/rtl-ppa-workflow.webp)
 
 ## Peer-Reviewed Publications
 
